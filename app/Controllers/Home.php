@@ -8,4 +8,9 @@ class Home extends BaseController
     {
         return view('welcome_message');
     }
+
+    public function about(): string
+    {
+        return 'About Page: Learning CodeIgniter 4 step by step!';
+    }
 }
