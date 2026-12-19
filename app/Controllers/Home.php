@@ -11,6 +11,8 @@ class Home extends BaseController
 
     public function about(): string
     {
-        return 'About Page: Learning CodeIgniter 4 step by step!';
+        return view('about', [
+            'title' => 'About',
+        ]);
     }
 }
